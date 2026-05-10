@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @walidharb2429
+- 👋 Hi, I’m @walidharb
 - 👀 I’m interested in chemistry and python
 - 🌱 I’m currently learning data analysis
 - 💞️ I’m looking to collaborate on molecular dynamic and AI
